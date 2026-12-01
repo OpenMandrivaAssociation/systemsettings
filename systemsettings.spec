@@ -35,6 +35,7 @@ BuildRequires: cmake(KF6Notifications)
 BuildRequires: cmake(KF6Crash)
 BuildRequires: cmake(KF6KIO)
 BuildRequires: cmake(KF6Service)
+BuildRequires: cmake(KF6XmlGui)
 BuildRequires: cmake(KF6DBusAddons)
 BuildRequires: cmake(LibKWorkspace) >= 5.27.80
 Requires: kde-cli-tools >= 6.0
